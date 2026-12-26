@@ -1,0 +1,50 @@
+package com.umut.agtarayici.domain
+
+/** mDNS hizmet türlerinin okunur adları. */
+object ServiceNames {
+    private val NAMES = mapOf(
+        "_http._tcp" to "Web arayüzü",
+        "_googlecast._tcp" to "Google Cast",
+        "_airplay._tcp" to "AirPlay",
+        "_raop._tcp" to "AirPlay ses",
+        "_ipp._tcp" to "Yazıcı (IPP)",
+        "_ipps._tcp" to "Yazıcı (IPPS)",
+        "_printer._tcp" to "Yazıcı",
+        "_pdl-datastream._tcp" to "Yazıcı (RAW)",
+        "_scanner._tcp" to "Tarayıcı",
+        "_uscan._tcp" to "Tarayıcı (eSCL)",
+        "_smb._tcp" to "Dosya paylaşımı (SMB)",
+        "_afpovertcp._tcp" to "Apple dosya paylaşımı",
+        "_workstation._tcp" to "İş istasyonu",
+        "_device-info._tcp" to "Cihaz bilgisi",
+        "_companion-link._tcp" to "Apple eşleşme",
+        "_hap._tcp" to "HomeKit",
+        "_homekit._tcp" to "HomeKit",
+        "_spotify-connect._tcp" to "Spotify Connect",
+        "_esphomelib._tcp" to "ESPHome",
+        "_arduino._tcp" to "Arduino OTA",
+        "_androidtvremote2._tcp" to "Android TV kumanda",
+        "_amzn-wplay._tcp" to "Amazon Fire TV",
+        "_sleep-proxy._udp" to "Uyku vekili",
+        "_ssh._tcp" to "SSH",
+        "_sftp-ssh._tcp" to "SFTP",
+        "_rfb._tcp" to "Ekran paylaşımı (VNC)",
+        "_miio._udp" to "Xiaomi Mi Home",
+        "_hue._tcp" to "Philips Hue",
+        "_matter._tcp" to "Matter",
+        "_matterc._udp" to "Matter (eşleşme)",
+        "_adb-tls-connect._tcp" to "Kablosuz hata ayıklama",
+        "_mqtt._tcp" to "MQTT",
+        "_home-assistant._tcp" to "Home Assistant",
+        "_sonos._tcp" to "Sonos",
+        "_daap._tcp" to "iTunes paylaşımı",
+        "_dlna._tcp" to "DLNA",
+        "_nvstream._tcp" to "NVIDIA Shield",
+        "_xbox._tcp" to "Xbox",
+        "_psn._tcp" to "PlayStation",
+        "_apple-mobdev2._tcp" to "iPhone/iPad",
+        "_viziocast._tcp" to "Vizio Cast",
+    )
+
+    fun label(type: String): String = NAMES[type.lowercase()] ?: type
+}

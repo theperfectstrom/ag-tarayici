@@ -1,0 +1,15 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.kotlin/
+__pycache__/
+*.apk
+pc/.derleme/
+pc/dist/
+pc/build/
+pc/*.spec
+
+# Yerel notlar ve kişisel veriler
+CLAUDE.md
+pc/gecmis/
